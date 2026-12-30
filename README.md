@@ -62,4 +62,4 @@ That's how I did it — change a number, look at the picture.
 想換顏色或煙火多一點，改 `episodes/tamsui_vertical.py`
 裡的數字再跑一次就好。我也是這樣邊改邊看的。
 
-<sub>Engine: formflux by Sxnjiq, MIT License. The Danjiang Bridge episode is mine. / 引擎 formflux by Sxnjiq，MIT 授權。淡江大橋這支是我寫的。</sub>
+
